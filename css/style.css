@@ -1,0 +1,635 @@
+/* ===========================
+   GLOBAL STYLES
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f8fafc;
+    color:#333;
+    line-height:1.6;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+}
+
+ul{
+    list-style:none;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+header{
+    background:#0f172a;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.navbar{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 0;
+}
+
+.logo{
+    color:#fff;
+    font-size:30px;
+    font-weight:700;
+}
+
+.nav-links{
+    display:flex;
+    gap:25px;
+}
+
+.nav-links a{
+    color:white;
+    transition:.3s;
+    font-weight:500;
+}
+
+.nav-links a:hover,
+.nav-links .active{
+    color:#14b8a6;
+}
+
+.menu-btn{
+    display:none;
+    color:white;
+    font-size:28px;
+    cursor:pointer;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.btn{
+    display:inline-block;
+    background:#2563eb;
+    color:white;
+    padding:12px 28px;
+    border-radius:8px;
+    transition:.3s;
+    margin-top:20px;
+}
+
+.btn:hover{
+    background:#1d4ed8;
+}
+
+.btn-secondary{
+    display:inline-block;
+    margin-top:20px;
+    color:white;
+    background:#14b8a6;
+    padding:10px 24px;
+    border-radius:8px;
+}
+
+.btn-secondary:hover{
+    background:#0d9488;
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 8%;
+    gap:40px;
+    background:white;
+}
+
+.hero-content{
+    flex:1;
+}
+
+.hero-content h1{
+    font-size:48px;
+    color:#0f172a;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+.hero-image{
+    flex:1;
+}
+
+.hero-image img{
+    border-radius:15px;
+}
+
+/* ===========================
+   PAGE BANNER
+=========================== */
+
+.page-banner{
+    text-align:center;
+    padding:80px 20px;
+    background:#2563eb;
+    color:white;
+}
+
+.page-banner h1{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+/* ===========================
+   ABOUT PREVIEW
+=========================== */
+
+.about-preview{
+    padding:80px 8%;
+    text-align:center;
+    background:#fff;
+}
+
+.about-preview h2{
+    font-size:36px;
+    margin-bottom:20px;
+}
+
+.about-preview p{
+    max-width:900px;
+    margin:auto;
+}
+
+/* ===========================
+   ABOUT PAGE
+=========================== */
+
+.about-section{
+    display:flex;
+    align-items:center;
+    gap:50px;
+    padding:80px 8%;
+    background:white;
+}
+
+.about-image,
+.about-content{
+    flex:1;
+}
+
+.about-image img{
+    border-radius:12px;
+}
+
+.about-content h2{
+    margin-bottom:20px;
+    font-size:35px;
+}
+
+.about-content p{
+    margin-bottom:18px;
+}
+
+/* ===========================
+   MISSION & VISION
+=========================== */
+
+.mission-vision{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+    padding:70px 8%;
+    background:#eef4ff;
+}
+
+.box{
+    background:white;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.box h2{
+    margin-bottom:15px;
+    color:#2563eb;
+}
+
+/* ===========================
+   SERVICES
+=========================== */
+
+.services{
+    padding:80px 8%;
+    text-align:center;
+    background:#f8fafc;
+}
+
+.services h2{
+    margin-bottom:50px;
+    font-size:38px;
+}
+
+.service-container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    padding:20px;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    border-radius:10px;
+    margin-bottom:18px;
+}
+
+.card h3{
+    margin-bottom:12px;
+    color:#2563eb;
+}
+/* ===========================
+   SERVICES PAGE
+=========================== */
+
+.services-page{
+    padding:80px 8%;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.service-box{
+    background:#fff;
+    border-radius:12px;
+    padding:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.service-box:hover{
+    transform:translateY(-8px);
+}
+
+.service-box img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+.service-box h2{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.service-box p{
+    margin-bottom:15px;
+}
+
+.service-box ul{
+    list-style:disc;
+    padding-left:20px;
+    margin-bottom:20px;
+}
+
+.service-box ul li{
+    margin-bottom:8px;
+}
+
+/* ===========================
+   WHY CHOOSE US
+=========================== */
+
+.why-us{
+    padding:80px 8%;
+    text-align:center;
+    background:#eef4ff;
+}
+
+.why-us h2{
+    font-size:36px;
+    margin-bottom:40px;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.feature{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.feature h3{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+/* ===========================
+   TEAM
+=========================== */
+
+.team{
+    padding:80px 8%;
+    text-align:center;
+}
+
+.team h2{
+    margin-bottom:40px;
+}
+
+.team-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.team-card{
+    background:white;
+    border-radius:12px;
+    padding:20px;
+    box-shadow:0 6px 18px rgba(0,0,0,.08);
+}
+
+.team-card img{
+    width:150px;
+    height:150px;
+    object-fit:cover;
+    border-radius:50%;
+    margin:0 auto 20px;
+}
+
+.team-card h3{
+    color:#2563eb;
+}
+
+/* ===========================
+   SKILLS
+=========================== */
+
+.skills{
+    padding:80px 8%;
+    background:#f8fafc;
+}
+
+.skills h2{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.skill{
+    margin-bottom:25px;
+}
+
+.progress{
+    width:100%;
+    height:25px;
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.progress-bar{
+    height:100%;
+    background:#2563eb;
+    color:white;
+    text-align:center;
+    line-height:25px;
+    font-size:14px;
+}
+
+/* ===========================
+   CONTACT
+=========================== */
+
+.contact-section{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    padding:80px 8%;
+}
+
+.contact-info{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.contact-info h2{
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+.contact-info p{
+    margin-bottom:15px;
+}
+
+.contact-form{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:14px;
+    margin-bottom:18px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+    font-family:'Poppins',sans-serif;
+}
+
+.contact-form textarea{
+    resize:none;
+}
+
+.contact-form button{
+    border:none;
+    cursor:pointer;
+}
+
+#successMessage{
+    margin-top:15px;
+    color:green;
+    font-weight:600;
+}
+
+/* ===========================
+   MAP
+=========================== */
+
+.map{
+    padding:80px 8%;
+    text-align:center;
+}
+
+.map h2{
+    margin-bottom:25px;
+}
+
+/* ===========================
+   STATS
+=========================== */
+
+.stats{
+    padding:70px 8%;
+    background:#2563eb;
+    color:white;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+    text-align:center;
+}
+
+.stat h2{
+    font-size:40px;
+}
+
+/* ===========================
+   TESTIMONIAL
+=========================== */
+
+.testimonial{
+    padding:80px 8%;
+    text-align:center;
+    background:white;
+}
+
+.testimonial h2{
+    margin-bottom:20px;
+}
+
+.testimonial p{
+    max-width:700px;
+    margin:0 auto 20px;
+    font-style:italic;
+}
+
+/* ===========================
+   CTA
+=========================== */
+
+.cta{
+    padding:80px 8%;
+    text-align:center;
+    background:#14b8a6;
+    color:white;
+}
+
+.cta h2{
+    font-size:36px;
+    margin-bottom:20px;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+    background:#0f172a;
+    color:white;
+    margin-top:0;
+}
+
+.footer-content{
+    padding:60px 8%;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:40px;
+}
+
+.footer-content h3{
+    margin-bottom:15px;
+}
+
+.footer-content ul li{
+    margin-bottom:10px;
+}
+
+.footer-content a{
+    color:white;
+}
+
+.footer-content a:hover{
+    color:#14b8a6;
+}
+
+.copyright{
+    text-align:center;
+    padding:20px;
+    border-top:1px solid rgba(255,255,255,.15);
+}
+
+/* ===========================
+   SIMPLE ANIMATION
+=========================== */
+
+.card,
+.service-box,
+.team-card,
+.feature{
+    animation:fadeUp .8s ease;
+}
+
+@keyframes fadeUp{
+
+from{
+    opacity:0;
+    transform:translateY(30px);
+}
+
+to{
+    opacity:1;
+    transform:translateY(0);
+}
+
+}
